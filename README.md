@@ -82,7 +82,7 @@ Best holdout result: **XGBoost, RMSE 0.805 · MAE 0.634 · R² 0.368**, with Ran
 
 ```
 Languages     C++ · C · Python · Kotlin · Java · SQL · Bash
-Systems       Linux (primary) · Git · GitHub Actions · gdb · Make · HDF5 · REST
+Systems       macOS · Linux (CI) · Git · GitHub Actions · gdb · Make · HDF5 · REST
 ML            PyTorch · timm · scikit-learn · XGBoost · TensorFlow/Keras
               NumPy · Pandas · Grad-CAM · torchmetrics
 Building      FastAPI · Flask · Weaviate · Qdrant · LiveKit · Streamlit · Jetpack Compose
